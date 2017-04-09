@@ -4,7 +4,7 @@ FIX for desc populating name
 GPXParser.m
 
 -    if ([elementName isEqualToString:@"desc"] &&  self.waypoint) {
-SHOULD BE
+`<br>`SHOULD BE
 +    if ([elementName isEqualToString:@"name"] &&  self.waypoint) {
 
 and
